@@ -5,25 +5,26 @@ This API is for adding new student to the system. It will just save some basic d
 * request body :
 ```json 
 {
-	"genRegNo" : 1,
-	"bookNo" : 1,
-	"admissionStd" : 1,	//classId
-	"admissionDate" : yyyy-MM-dd,
-	"prevSchool" : "School name",
-	"firstName" : "first name",
-	"middleName" : "middle name",
-	"lastName" : "last name",
-	"adharNumber" : "adhar number",
-	"birthDate" : yyyy-MM-dd,
-	"gender" : male,
-	"religion" : "religion",
-	"caste" : "caste",
-	"nationality" : "nationality",
-	"mobile" : "9999999999",
-	"email" : "test@g.com",
-	"addredd" : "address",
-	"transportOpted" : boolean,
-	"route" : routeId,
+    "genRegNo": 1,
+    "bookNo": 1,
+    "admissionStd": "LKG",
+    "admissionDate": "2022-05-22",
+    "academicYear" : "AY-2021-22",
+    "prevSchool": "My Prev School",
+    "firstName": "first name",
+    "middleName": "middle name",
+    "lastName": "last name",
+    "adharNumber": "adhar number",
+    "birthDate": "1998-05-22",
+    "gender": "Male",
+    "religion": "religion",
+    "caste": "caste",
+    "nationality": "nationality",
+    "mobileNumber": "9999999999",
+    "email": "test@g.com",
+    "address": "address",
+    "transportOpted": true,
+    "route": "Ghotan-Khanapur"
 }
 ```
 
