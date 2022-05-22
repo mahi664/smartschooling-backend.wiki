@@ -1,4 +1,4 @@
-# 1. Add new student :
+# 1. Add new student
 This API is for adding new student to the system. It will just save some basic details about student and not all advance details. 
 * URL : /student
 * method : POST
