@@ -61,6 +61,30 @@ This API is for adding new student to the system. It will just save some basic d
 This is a GET API for retrieving student list from the system. It will just fetch basic details about student and not all advance details. 
 * URL : /students?page=1&size=5 , /students?page=1  , /students?size=5  , /students?filter=data&page=1&size=5
 * method : GET
+* response body : 
+```json
+{
+	"genRegNo" : 1,
+	"classDet" : {
+		"id" : 1,
+		"name" : "class name"
+	},
+	"firstName" : "first name",
+	"middleName" : "middle name",
+	"lastName" : "last name",
+	"adharNumber" : "adhar number",
+	"birthDate" : yyyy-MM-dd,
+	"gender" : male,
+	"religion" : "religion",
+	"caste" : "caste",
+	"nationality" : "nationality",
+	"mobile" : "9999999999",
+	"email" : "test@g.com",
+	"addredd" : "address",
+	"transportOpted" : boolean
+}
+```
+
 * response body with success:
 ```json
 {
