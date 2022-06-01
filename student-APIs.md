@@ -61,6 +61,16 @@ This API is for adding new student to the system. It will just save some basic d
 This is a GET API for retrieving student list from the system. It will just fetch basic details about student and not all advance details. 
 * URL : /students?page=1&size=5 , /students?page=1  , /students?size=5  , /students?filter=data&page=1&size=5
 * method : GET
+* request body :
+```json
+{
+	"class" : "LKG",
+	"transportOpted" : "Y",
+	"gender" : "male",
+	"caster" : "string",
+	"quickSearchText" : "string"
+}
+```
 * response body : 
 ```json
 {
