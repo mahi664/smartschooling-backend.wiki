@@ -125,7 +125,7 @@ This is a GET API for retrieving student list from the system. It will just fetc
 }
 ```
 ***
-# 3. Get student Data
+# 3. Get student Data for Reg No
 This is a GET API for retrieving student data for regNo. 
 * URL : /students/general-register/{regNo}
 * method : GET
