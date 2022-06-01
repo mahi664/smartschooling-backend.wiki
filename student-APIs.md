@@ -114,3 +114,65 @@ This is a GET API for retrieving student list from the system. It will just fetc
 	}
 }
 ```
+***
+# 3. Get student Data
+This is a GET API for retrieving student data for the provided parameters. 
+* URL : /students?studentId=1&genRegNo=1
+* method : GET
+* response body : 
+```json
+{
+	"studentId" : 1,
+	"genRegNo" : 1,
+	"bookNo" : 1,
+	"admissionStd" : "LKG",
+	"admissionDate" : "2022-05-31",
+	"academicYear" : "AY-2021-22",
+	"prevSchool" : "Test School",
+	"firstName" : "first name",
+	"middleName" : "middle name",
+	"lastName" : "last name",
+	"adharNumber" : "adhar number",
+	"mobileNumber" : "9999999999",
+	"email" : "test@g.com",
+	"alternateMobile" : "9999999999",
+	"addredd" : "address",
+	"birthDate" : yyyy-MM-dd,
+	"gender" : male,
+	"religion" : "religion",
+	"caste" : "caste",
+	"nationality" : "nationality",
+	"transportOpted" : boolean,
+	"route" : "routeId"
+}
+```
+
+* response body with success:
+```json
+{
+	"success" : {
+		"successCode" : "200",
+		"successMessage" : "String",
+		"data" : [
+			{
+				
+			}
+		],
+		"totalItems" : 10,
+		"totalPages" : 3,
+		"currentPage" : 1
+	},
+	"error" : null
+}
+```
+* response body with error:
+```json
+{
+	"success" : null,
+	"error" : {
+		"errorCode" : "404",
+		"errorMessage" : "Record not found",
+		"errorMessages" : []
+	}
+}
+```
